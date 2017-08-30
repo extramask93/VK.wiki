@@ -1,14 +1,15 @@
 # Keyboard protocol fromat:
 
-    0               1               2               3   
+``` 0               1               2               3   
     0 1 2 3 4 5 6 7 0 1 2 3 4 5 6 7 0 1 2 3 4 5 6 7 0 1 2 3 4 5 6 7 
    +-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+
    |  Packet Size  |  Packet ID    |	DATA(UP TO 29 BYTES) 	   |
    +-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+
- 
+```
 ## Available Packet ID's:
-
-_PROTOCOL_VER 0x01_
+|ID|
+|--|
+|_PROTOCOL_VER 0x01_|
 _LOGIN_REQ 0x10_
 _KEYBOARD_WRITE_REQ 0x30_
 _MOUSE_WRITE_REQ 0x40_
@@ -22,7 +23,7 @@ _REQUEST_OK 0xF5_
 
 ## Example communication(positive case):
 
-**CLIENT	**					**SERVER**
+```CLIENT						                SERVER
 [PROTOCOL_VER]				->	
 							<-	[REQUEST_OK]/[UNSUPORTED_PROTOCOL]
 [LOGIN_REQ+DATA]			->	
@@ -31,4 +32,4 @@ _REQUEST_OK 0xF5_
 							<-	[REQUEST_OK]/[REQUEST_FAILED]
 [DISCONNECT_REQ]			->	
 
-
+```
