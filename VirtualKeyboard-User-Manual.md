@@ -67,7 +67,11 @@ on remote machine.
 **-- ip** specifies ip or a remote keyboard,
 
 **-- port** specifies port of a remote keyboard,
-
+## Return codes:
+0 - application returned successfully,
+1 - connection error,
+2 - error during parsing macro file,
+3 - general error
 # Appendix 1
 
 ## Macro structure.
