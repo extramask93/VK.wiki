@@ -22,14 +22,14 @@ _REQUEST_FAILED 0xF4_
 _REQUEST_OK 0xF5_
 
 ## Example communication(positive case):
-
-```CLIENT						                SERVER
-[PROTOCOL_VER]				->	
-							<-	[REQUEST_OK]/[UNSUPORTED_PROTOCOL]
-[LOGIN_REQ+DATA]			->	
-							<-	[LOGIN_OK] /[LOGIN_FAILED]
+```
+      CLIENT				             SERVER
+[PROTOCOL_VER]			->	
+					<-  [REQUEST_OK]/[UNSUPORTED_PROTOCOL]
+[LOGIN_REQ+DATA]	        ->	
+					<-  [LOGIN_OK] /[LOGIN_FAILED]
 [KEYBOARD_WRITE_REQ+DATA]	->
-							<-	[REQUEST_OK]/[REQUEST_FAILED]
-[DISCONNECT_REQ]			->	
+					<-  [REQUEST_OK]/[REQUEST_FAILED]
+[DISCONNECT_REQ]		->	
 
 ```
