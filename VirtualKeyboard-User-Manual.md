@@ -68,10 +68,13 @@ on remote machine.
 
 **-- port** specifies port of a remote keyboard,
 ## Return codes:
-0 - application returned successfully,
-1 - connection error,
-2 - error during parsing macro file,
-3 - general error
+|Code|Description|
+|-----|-----------|
+|0 |application returned successfully|
+|1 |connection error|
+|2 |error during parsing macro file|
+|3 |general error|
+
 # Appendix 1
 
 ## Macro structure.
