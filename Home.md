@@ -118,21 +118,15 @@ _MM100,100,0 MM100,-20,0_
 
 _MCLPM MCLPM_
 
-Table 1:
-|   |
+|Command|
 |---|
-|   |
-|   |
-|   |
-  Command | Description
---------- | ---------
-  KEY\_UP\_ARROW |
-  KEY\_DOWN\_ARROW|
-  KEY\_LEFT\_ARROW|
-  KEY\_RIGHT\_ARROW|
-  KEY\_BACKSPACE|
-  KEY\_TAB|
-  KEY\_RETURN|
+  |KEY\_UP\_ARROW| 
+  KEY\_DOWN\_ARROW
+  KEY\_LEFT\_ARROW
+  KEY\_RIGHT\_ARROW
+  KEY\_BACKSPACE
+  KEY\_TAB
+  KEY\_RETURN
   KEY\_ESC
   KEY\_INSERT
   KEY\_DELETE
