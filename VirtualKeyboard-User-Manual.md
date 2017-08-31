@@ -37,21 +37,25 @@ should click F12 key.
 every send packet structure in real time. User should avoid this option,
 it significantly impacts the performance.
 
-**--macro** option with text file argument lets the user run predefined
+**--macro** option with text file name as an argument lets the user run predefined
 macro script. It’s syntax is described in Appendix 1.
+Example:
+_VirtualKeyboard.exe --macro mymacro.txt --ip 192.168.2.116 --port 21_
 
 **-- setip** lets user specify network card settings of a remote keyboard.
 Argumets should be given as follows: 1/0,ip
 adddress,port,Netmask,GateWay. Where: 1 – dhcp, 0 – static settings
 When specifying dhcp, all the rest should be filled with zeros.
-
-**-- record** records and puts user actons into specified macro file. Not
-available in version 1.0
-
+Example:
+_VirtualKeyboard.exe --setip 0,112.192.3.0,255.255.255.0,255.255.255.0 --ip 192.168.2.116 --port 21_
+**-- record** records and puts user actons into specified macro file.
+Example:
+_VirtualKeyboard.exe --record mymacrorec.txt -m -s --ip 192.168.2.116 --port 21_
 **-- free** lets user to send keystrokes in real time from host computer to
 the remote keyboard. To actually capture anything, should be used with
 --keyboard and --mouse switches.
-
+Example:
+_VirtualKeyboard.exe --free -k -d --ip 192.168.2.116 --port 21_
 **-- keyboard** switch used in combination with --free and --record option.
 Hooks into keyboard procedure.
 
