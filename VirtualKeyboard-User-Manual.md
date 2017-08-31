@@ -156,6 +156,8 @@ KEY_RALT
 KEY_PAUSE
 KEY_SCROLL_LOCK
 KEY_PRT_SCR
+## Supported keyboard layout
+![Keyboard](https://github.com/extramask93/images/blob/master/layout.png)
 ## Long mode:
 
 This mode while being heavy typing oriented offers: button combinations,
@@ -195,7 +197,7 @@ _keyboardPush KEY\_SHIFT_
 
 _keyboardPush KEY\_DELETE_
 
-_keyboardReleaseAll_
+_keyboardReleaseAll 0_
 
 _END_
 
