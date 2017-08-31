@@ -10,3 +10,5 @@ Facilities of mouse and keyboard are supplied throught ‘USB_FS’ connector. I
 ## Known issues:
 Hot plugging Ethernet cable requires restart of the device.
 Sometimes during first initialization in DHCP mode board shows server address as ‘0.0.0.0’. In order to fix this issue board should be restarted.
+## Build instructions:
+Recommended build solution is to just clone the project from [https://github.com/extramask93/VK_STM](https://github.com/extramask93/VK_STM) and import it to the _System Worbench for STM32_ IDE. Which could be obtained from:[Openstm32.org](http://www.openstm32.org/Downloading+the+System+Workbench+for+STM32+installer)
