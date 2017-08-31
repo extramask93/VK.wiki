@@ -145,7 +145,17 @@ _MCLPM MCLPM_
   KEY\_F...
   KEY\_F12
   KEY\_SPACE
-
+  KEY_LSHIFT
+KEY_LCTR
+KEY_LWIN
+KEY_LALT
+KEY_RSHIFT
+KEY_RCTR
+KEY_RWIN
+KEY_RALT
+KEY_PAUSE
+KEY_SCROLL_LOCK
+KEY_PRT_SCR
 ## Long mode:
 
 This mode while being heavy typing oriented offers: button combinations,
@@ -182,7 +192,7 @@ _\[LONG\]_
 _DO 5_
 
 _keyboardPush KEY\_SHIFT_
-_****_
+
 _keyboardPush KEY\_DELETE_
 
 _keyboardReleaseAll_
