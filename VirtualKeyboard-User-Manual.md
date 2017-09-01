@@ -68,7 +68,7 @@ on remote machine.
 **-- ip** specifies ip or a remote keyboard,  
 **-- port** specifies port of a remote keyboard,  
 ## Config file:
-This app supports command parameters supplied from config file. To be taken into account, the config file should be named 'config.ini'and should not contain sections. More info at: [http://www.boost.org/doc/libs/1_55_0/doc/html/program_options/overview.html#idp163379208](http://www.boost.org/doc/libs/1_55_0/doc/html/program_options/overview.html#idp163379208)
+This app supports command parameters supplied from a config file. To be taken into account, the config file should be named 'config.ini'and should not contain sections. More info at: [http://www.boost.org/doc/libs/1_55_0/doc/html/program_options/overview.html#idp163379208](http://www.boost.org/doc/libs/1_55_0/doc/html/program_options/overview.html#idp163379208)
 ## Return codes:
 |Code|Description|
 |-----|-----------|
