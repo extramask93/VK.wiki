@@ -8,12 +8,12 @@ remote keyboard emulator, according to “Remote keyboard. User Manual”.
 
 1.  Build From Source:
 
-    Be sure to properly set-up boost libraries:
+    Be sure to properly set-up the boost libraries:
     <http://www.boost.org/doc/libs/1_64_0/more/getting_started/windows.html>
 
     Download Source Code:
     <https://github.com/extramask93/VK>
-    Build with c++14 compiler.
+    Be sure to build with a c++14 compliant compiler.
 
 1.  Download Pre-compiled windows binary from:
 [https://sourceforge.net/projects/virtualkeyboardgt/files/1.0.0/Precompiled/](https://sourceforge.net/projects/virtualkeyboardgt/files/1.0.0/Precompiled/)
