@@ -16,7 +16,7 @@ remote keyboard emulator, according to “Remote keyboard. User Manual”.
     Be sure to build with a c++14 compliant compiler.
 
 1.  Download Pre-compiled windows binary from:
-[https://sourceforge.net/projects/virtualkeyboardgt/files/1.0.0/Precompiled/](https://sourceforge.net/projects/virtualkeyboardgt/files/1.0.0/Precompiled/)
+[https://sourceforge.net/projects/virtualkeyboardgt/files/](https://sourceforge.net/projects/virtualkeyboardgt/files/)
 
 ## **2\. Version:**
 
