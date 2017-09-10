@@ -21,9 +21,9 @@ byte 2: modifiers -
 byte 3-8: key codes  
 ### For ip change:  
 byte 0: reserved,  
-byte 1-4: ip address,
-byte 5: port  
-byte 6-9: net mask address,
+byte 1-4: ip address,  
+byte 5: port,  
+byte 6-9: net mask address,  
 byte 10-13: gateway address,    
 ## Available Packet ID's:
 |ID|
