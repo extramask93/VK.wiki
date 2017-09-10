@@ -7,6 +7,18 @@
    |  Packet Size  |  Packet ID    |	DATA(UP TO 29 BYTES) 	   |
    +-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+
 ```
+## Data stucture:
+### For mouse:
+byte 0: 0x00
+byte 1: buttons
+byte 2: x
+byte 3: y
+byte 4: wheel
+### For keyboard:
+byte 0: 0x01,
+byte 1: reserved,
+byte 2: modifiers - 
+byte 3-8: key codes
 ## Available Packet ID's:
 |ID|
 |--|
