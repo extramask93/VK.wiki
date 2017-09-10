@@ -25,6 +25,8 @@ byte 1-4: ip address(little endian),
 byte 5: port,  
 byte 6-9: net mask address(little endian),  
 byte 10-13: gateway address(little endian),    
+### Rest:
+Data structure is ignored.  
 ## Available Packet ID's:
 |ID|
 |--|
