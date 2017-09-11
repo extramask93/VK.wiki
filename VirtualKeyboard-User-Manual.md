@@ -20,7 +20,7 @@ remote keyboard emulator, according to [Remote keyboard. UserManual](https://git
 
 ## **2\. Version:**
 
-This manual covers version 1.2 of VirtualKeyboard desktop application.
+This manual covers version 1.2.x of VirtualKeyboard desktop application.
 To check Locally installed version please type virtualkeyboard.exe--version in Your windows console.
 
 ## **3\. Available Functions:**
