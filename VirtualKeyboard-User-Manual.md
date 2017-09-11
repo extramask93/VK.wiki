@@ -29,7 +29,7 @@ Note: All of the listed options could be supplied from a file, named:
 “config.ini” or directly as command line arguments. To list all
 available options run virtualkeyboard.exe with \[-h\] parameter.
 Additionally to stop application while in *record *or *free *mode user
-should click F12 key.
+should click combination of ALT and F9 key.
 
 ![Options](https://github.com/extramask93/images/blob/master/options2.png)
 
@@ -37,38 +37,34 @@ should click F12 key.
 every send packet structure in real time. User should avoid this option,
 it significantly impacts the performance.
 
-**--macro** option with text file name as an argument lets the user run predefined
+**--macro** option with text file name as an argument, lets the user run predefined
 macro script. It’s syntax is described in Appendix 1.  
 Example:  
 _VirtualKeyboard.exe --macro mymacro.txt --ip 192.168.2.116 --port 21_
 
 **-- setip** lets user specify network card settings of a remote keyboard.
 Argumets should be given as follows: 1/0,ip
-adddress,port,Netmask,GateWay. Where: 1 – dhcp, 0 – static settings
-When specifying dhcp, all the rest should be filled with zeros.  
+adddress,port,Netmask,GateWay.
 Example:  
 _VirtualKeyboard.exe --setip 0,112.192.3.0,255.255.255.0,255.255.255.0 --ip 192.168.2.116 --port 21_  
 **-- record** records and puts user actons into specified macro file.  
 Example:  
-_VirtualKeyboard.exe --record mymacrorec.txt -m -s --ip 192.168.2.116 --port 21_  
+_VirtualKeyboard.exe --record mymacrorec.txt --ip 192.168.2.116 --port 21_  
 **-- free** lets user to send keystrokes in real time from host computer to
-the remote keyboard. To actually capture anything, should be used with
---keyboard and --mouse switches.  
+the remote keyboard.   
 Example:  
-_VirtualKeyboard.exe --free -k -d --ip 192.168.2.116 --port 21_  
-**-- keyboard** switch used in combination with --free and --record option.
-Hooks into keyboard procedure.  
-
-**-- mouse** switch used in combination with --free and --record option.
-Hooks into mouse procedure.  
-**-- dual** switch specifies that every keystroke will be executed on host
-and remote machine.  
-**-- singular** switch specifies that every keystroke will be executed only
-on remote machine.  
+_VirtualKeyboard.exe --free --ip 192.168.2.116 --port 21_  
+**-- device** switch used in combination with --free and --record option.
+Depending on arguments (m or/and k)Hooks into keyboard or/and mouse procedure.   
+**-- mode** depending on the arguments (s or d)switch specifies that every keystroke will be executed on host only or host
+and remote machine.   
 **-- ip** specifies ip or a remote keyboard,  
 **-- port** specifies port of a remote keyboard,  
 ## Config file:
-This app supports command parameters supplied from a config file. To be taken into account, the config file should be named 'config.ini'and should not contain sections. More info at: [http://www.boost.org/doc/libs/1_55_0/doc/html/program_options/overview.html#idp163379208](http://www.boost.org/doc/libs/1_55_0/doc/html/program_options/overview.html#idp163379208)
+This app supports command parameters supplied from a config file. To be taken into account, the config file should be named 'config.ini'and should have structure like:  
+_ip = 192.168.2.1_
+_port = 50_
+_device = km_
 ## Return codes:
 |Code|Description|
 |-----|-----------|
