@@ -8,23 +8,21 @@
    +-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+
 ```
 ## Data stucture:
-### For mouse:
-byte 0: 0x00,  
-byte 1: buttons,  
-byte 2: x,  
-byte 3: y,  
-byte 4: wheel,  
-### For keyboard:  
-byte 0: 0x01,  
-byte 1: reserved,  
-byte 2: modifiers -   
-byte 3-8: key codes  
+### For mouse: 
+byte 0: buttons(Left button=1, Right button=2),  
+byte 1: x(signed),  
+byte 2: y(signed),  
+byte 3: wheel(signed),  
+### For keyboard:   
+byte 0: reserved,  
+byte 1: modifiers - L_CTRL - 1, L_SHIFT - 2, L_ALT - 4, L_GUI - 8, R_CTRL - 16, R_SHIFT - 32, R_ALT - 64, R_GUI - 128,   
+byte 2-7: key codes  
 ### For ip change:  
 byte 0: reserved,  
 byte 1-4: ip address(little endian),  
-byte 5: port,  
-byte 6-9: net mask address(little endian),  
-byte 10-13: gateway address(little endian),    
+byte 5-6: port(little endian),  
+byte 7-10: net mask address(little endian),  
+byte 11-14: gateway address(little endian),    
 ### Rest:
 Data structure is ignored.  
 ## Available Packet ID's:
