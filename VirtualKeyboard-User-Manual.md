@@ -31,7 +31,7 @@ available options run virtualkeyboard.exe with \[-h\] parameter.
 Additionally to stop application while in *record *or *free *mode user
 should click F12 key.
 
-![Options](https://github.com/extramask93/images/blob/master/options.png)
+![Options](https://github.com/extramask93/images/blob/master/options2.png)
 
 **--verbose** option is available mainly for debugging purposes, it lists
 every send packet structure in real time. User should avoid this option,
