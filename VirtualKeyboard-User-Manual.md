@@ -2,7 +2,7 @@
 # **User manual:**
 
 Important: before proceeding with this manual be sure to properly set up
-remote keyboard emulator, according to “Remote keyboard. User Manual”.
+remote keyboard emulator, according to [Remote keyboard. UserManual](https://github.com/extramask93/VK/wiki/Remote-Keyboard-User-Manual).  
 
 ## **1\. Installation:**
 
