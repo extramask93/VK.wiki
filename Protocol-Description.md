@@ -17,7 +17,7 @@ byte 3: wheel(signed),
 byte 0: reserved,  
 byte 1: modifiers - L_CTRL - 1, L_SHIFT - 2, L_ALT - 4, L_GUI - 8, R_CTRL - 16, R_SHIFT - 32,  
 R_ALT - 64, R_GUI - 128,   
-byte 2-7: key codes  
+byte 2-7: key codes(according to HID standard)  
 ### For ip change:  
 byte 0: reserved,  
 byte 1-4: ip address(little endian),  
