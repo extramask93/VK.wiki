@@ -72,7 +72,9 @@ _device = km_
 |1 |connection error|
 |2 |error during parsing macro file|
 |3 |general error|
-
+## Known issues:  
+* Macro recording mode does not take into account delays between the actions. User should manually fill macro file with desired delays.
+* Sometimes mouse double click run from macro file is interpreted as single click, in this sitiuation user shoud manually set delay between consecutive button pressess and releases.
 # Appendix 1
 
 ## Macro structure.
