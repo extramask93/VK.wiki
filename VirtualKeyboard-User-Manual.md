@@ -62,9 +62,9 @@ and remote machine.
 **-- port** specifies port of a remote keyboard,  
 ## Config file:
 This app supports command parameters supplied from a config file. To be taken into account, the config file should be named 'config.ini'and should have structure like:  
-_ip = 192.168.2.1_
-_port = 50_
-_device = km_
+_ip = 192.168.2.1_  
+_port = 50_  
+_device = km_  
 ## Return codes:
 |Code|Description|
 |-----|-----------|
@@ -159,7 +159,7 @@ KEY_PRT_SCR
 ## Long mode:
 
 This mode while being heavy typing oriented offers: button combinations,
-delays and single nested loops.
+delays and single nested loops. From version 1.2.0 loops are also available in short mode.
 
 ### Syntax:
 
